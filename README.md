@@ -53,7 +53,7 @@ keyboard directly over a USB-MIDI interface using the documented Casio SysEx pro
 
 1. Download `KNET-IDES3.0-Setup.exe` from Releases.
 2. Run it and choose the install folder.
-3. Start **KNETxCASIO**, connect the keyboard and press **SEARCH FOR HARDWARE**.
+3. Start **KNET-IDES3.0**, connect the keyboard and press **SEARCH FOR HARDWARE**.
 
 ## Updates
 
