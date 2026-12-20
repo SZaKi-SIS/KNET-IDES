@@ -102,4 +102,4 @@ worked for you.
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+KNET-IDES 3.0 - © KNET-Sis.
