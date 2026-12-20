@@ -76,7 +76,7 @@ worked for you.
 
 ---
 
-## Disclaimer / Ostrzeżenia
+## Disclaimer 
 
 - **Unofficial project.** It is not made by, endorsed by or affiliated with CASIO.
   "Casio", "CTK", "WK" and the model names belong to their owner.
