@@ -1,4 +1,4 @@
-# KNET IDES 3.0 · KNETxCASIO
+# KNET IDES 3.0 · 
 
 Music Data Manager and Wave Editor for the **Casio CTK-900 / WK-3200 / WK-3700** keyboards,
 with a sample-to-CKF converter (KiberTools), a Parameter Editor and a mixer.
