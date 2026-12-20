@@ -3,7 +3,7 @@
 Music Data Manager and Wave Editor for the **Casio CTK-900 / WK-3200 / WK-3700** keyboards,
 with a sample-to-CKF converter (KiberTools), a Parameter Editor and a mixer.
 
-KNETxCASIO is a Windows desktop app written in C# (.NET Framework 4.8). It talks to the
+KNET-IDES3.0 is a Windows desktop app written in C# (.NET Framework 4.8). It talks to the
 keyboard directly over a USB-MIDI interface using the documented Casio SysEx protocol
 (`44 11 02`, HDR / HDS / HDA bulk transfers) - no hidden Casio engines are involved.
 
