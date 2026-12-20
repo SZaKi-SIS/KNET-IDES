@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.1/KNET-IDES3.0-Setup.exe",
-  "sha256": "ecae505776067dc9047b3cdd2eea739247ccaf7f79984458ae08bc4b4e2a6bb7",
-  "notes": "Update window and its settings row are in English now. No data changes."
+  "version": "1.0.2",
+  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.2/KNET-IDES3.0-Setup.exe",
+  "sha256": "126e3cc93f84379ec4f7b0206603a2cc30aa721a1bce97d66efba97e28e9003b",
+  "notes": "Automatic update check at startup (the update source is built in); English update window."
 }
