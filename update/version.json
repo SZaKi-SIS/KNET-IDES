@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.0/KNET-IDES3.0-Setup.exe",
-  "sha256": "0d3c3a9fe76549bc6a488b6ae913169b31e18973f87670ef41143cf2dbfae4eb",
-  "notes": "Stable 1.0.0 - .NET 4.0 build (Win7 SP1 / Wine), slow USB-MIDI links handled, NO REPLY shown instead of fake EMPTY, clean close during MIDI sessions."
+  "sha256": "0d97998ee99502d5ed0d0db1897c9b65fa223395588ff6260efe9b993279c0b1",
+  "notes": "Stable 1.0.0 - .NET 4.0 build (Win7 SP1 / Wine), narrow-screen layout, MIDI RX diagnostics in the console log."
 }
