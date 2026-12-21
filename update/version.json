@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.0/KNET-IDES3.0-Setup.exe",
-  "sha256": "9a4184f4c9b60bf1a096d5bada98151bb6ef6937870423cbf45e66dcceee00e3",
-  "notes": "Stable 1.0.0 - .NET 4.0 build (works on Win7 SP1 / Wine), no update offered for now."
+  "sha256": "0a2a438cb83a1dd4cf70239ac58bf76ff8139d999decac65f4a0b85aa0ee1554",
+  "notes": "Stable 1.0.0 - .NET 4.0 build (Win7 SP1 / Wine), UI no longer freezes during memory reads, setup logs exact errors."
 }
