@@ -44,7 +44,7 @@ keyboard directly over a USB-MIDI interface using the documented Casio SysEx pro
 ## Requirements
 
 - Windows 7 or newer (Windows 10/11 recommended)
-- .NET Framework 4.0 (included with Windows 7 SP1; no extra download needed)
+- .NET Framework 4.0 (already on Windows 10/11; on Windows 7 install the small offline .NET 4.0 installer - no SHA-2 update needed, unlike 4.8)
 - A USB-MIDI interface (any class-compliant one; the app lets you pick the exact
   input/output in **SETTINGS → MIDI DEVICES**)
 - A Casio CTK-900 / WK-3200 / WK-3700 (other Casio models may answer partially)
