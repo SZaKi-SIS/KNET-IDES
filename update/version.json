@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.0/KNET-IDES3.0-Setup.exe",
-  "sha256": "35b34dd04e3d12071e0ea1aeb8e8ec76316f8958cd9a2b0a064865cdfd26ae1d",
-  "notes": "Stable 1.0.0 - no update is offered for now."
+  "sha256": "9a4184f4c9b60bf1a096d5bada98151bb6ef6937870423cbf45e66dcceee00e3",
+  "notes": "Stable 1.0.0 - .NET 4.0 build (works on Win7 SP1 / Wine), no update offered for now."
 }
