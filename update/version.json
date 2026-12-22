@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.0/KNET-IDES3.0-Setup.exe",
-  "sha256": "d0244342cd5cd91b703f1208fac95b9ff8ce1d14d6143faa94b8d4a604442ca4",
-  "notes": "Stable 1.0.0 - .NET 4.0 build (Win7 SP1 / Wine), clean MIDI shutdown on exit, narrow-screen layout, RX diagnostics."
+  "version": "1.0.1",
+  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.1/KNET-IDES3.0-Setup.exe",
+  "sha256": "550152243a8ae797d731b52f24649ca88e904363035187e9140e6091e1e4ec81",
+  "notes": "1.0.1 - Win7 SP1 32/64-bit, Windows 8/10/11, Wine (Linux) and Whisky (macOS). Responsive UI during MIDI transfers, small-screen layout, clean exit."
 }
