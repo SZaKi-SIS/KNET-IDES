@@ -96,9 +96,8 @@ worked for you.
 ## Credits
 
 - Made by **KNET-Sis**.
-- Casio conversion engine: the original Casio wave converter shipped with the
-  WK-3700 software (used locally, unchanged).
-- Thanks to the Casio MIDI Implementation documentation for the SysEx format.
+- Casio conversion engine
+- Casio MIDI Implementation documentation for the SysEx format.
 
 ## License
 
