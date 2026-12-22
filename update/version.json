@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.3/KNET-IDES3.0-Setup.exe",
-  "sha256": "1d81b0779d4404f0a225df76651cd87dc32eedb8c9ca4a20b014dfc3777829b5",
-  "notes": "1.0.3 - added CTK-691 support (IDES 2.0) and optimised engine."
+  "version": "1.0.4",
+  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.4/KNET-IDES3.0-Setup.exe",
+  "sha256": "2dd5e4084ca1b3238b788092b421ca4147d5f9cd2978f99ebd65b20910bccc19",
+  "notes": "1.0.4 - fixed bugs, better support for CTK-691, added debug for support."
 }
