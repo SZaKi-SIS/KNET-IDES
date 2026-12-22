@@ -57,7 +57,7 @@ keyboard directly over a USB-MIDI interface using the documented Casio SysEx pro
 
 ## Updates
 
-The app checks for updates in **SETTINGS → SZUKAJ AKTUALIZACJI**. It reads a small
+The app checks for updates in **SETTINGS → check for updates**. It reads a small
 `version.json` file, compares versions, downloads the new setup, verifies its
 SHA-256 and only then runs it.
 
