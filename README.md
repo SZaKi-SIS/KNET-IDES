@@ -2,8 +2,7 @@
 
 # KNET IDES 3.0
 
-**Direct USB-MIDI SysEx Toolkit · Wave Editor · Music Data Manager**  
-*Casio CTK-900 · WK-3200 · WK-3700*
+*Casio CTK-900 · WK-3200 · WK-3700 · CTK-691 · WK-3000 · WK-3500*
 
 | [🇺🇸 English](#english) | [🇷🇺 Русский](#russian) | [📦 Releases](../../releases) | [⚙️ .NET 4.0](#requirements) |
 | :---: | :---: | :---: | :---: |
