@@ -176,3 +176,23 @@ The `update/` folder of this repository holds the current `version.json`; older 
 </details>
 
 [Наверх](#knet-ides-30) · [English](#english)
+
+---
+
+## Screenshots
+
+<div align="center">
+
+| Music Data Manager | Wave Editor |
+| :---: | :---: |
+| <img src="screenshots/01-music-data-manager.png" width="420"> | <img src="screenshots/02-wave-editor.png" width="420"> |
+| **Knet Converter** | **Menu** |
+| <img src="screenshots/03-knet-converter.png" width="420"> | <img src="screenshots/04-menu.png" width="420"> |
+| **Parameter Editor** | **Mixer** |
+| <img src="screenshots/05-parameter-editor.png" width="420"> | <img src="screenshots/06-mixer.png" width="420"> |
+| **KiberTools** | **Audio Converter** |
+| <img src="screenshots/07-kibertools.png" width="420"> | <img src="screenshots/08-audio-converter.png" width="420"> |
+| **Settings** | **Languages** |
+| <img src="screenshots/09-settings.png" width="420"> | <img src="screenshots/10-languages.png" width="420"> |
+
+</div>
