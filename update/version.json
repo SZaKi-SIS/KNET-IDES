@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.5/KNET-IDES3.0-Setup.exe",
-  "sha256": "748783bfae9a29cfd907f4ea1ba19ec5e68a79aeac9d897246769f0cf1f9f7ef",
-  "notes": "1.0.5 (BETA) - CTK-691 (IDES 2.0) support: bug fixes and more support - correct Parameter Set mapping for tone upload, panel slot numbering, full memory scan. Documents data shortcut, UI/translation fixes and a detailed support debug report."
+  "version": "1.0.6",
+  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.6/KNET-IDES3.0-Setup.exe",
+  "sha256": "b27396f14ef5788f10c5fcf4526d354e31bb598fa2f552a5fffce480715ebf06",
+  "notes": "1.0.6 (BETA) - CTK-691 (IDES 2.0) support rebuilt from the official Casio MIDI Implementation: correct Drum/Instrument/Wave Parameter Set map, 16-wave voice stride, panel slot range labels (700-719 / 800-803), faster upload verify. UI: compact KEY RANGE picker, 3D neon piano, redesigned loading window, global dialog fade-in, idle repaint throttle and list flicker fixes."
 }
