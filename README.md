@@ -9,7 +9,7 @@
 
 </div>
 
-> **Quick Language Switch:** Click **[English](#english)** or **[Русский](#russian)** above, or expand the collapsible sections below inside each language.
+>
 
 ---
 
