@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.4/KNET-IDES3.0-Setup.exe",
-  "sha256": "2dd5e4084ca1b3238b788092b421ca4147d5f9cd2978f99ebd65b20910bccc19",
-  "notes": "1.0.4 - fixed bugs, better support for CTK-691, added debug for support."
+  "version": "1.0.5",
+  "url": "https://github.com/SZaKi-SIS/KNET-IDES/releases/download/v1.0.5/KNET-IDES3.0-Setup.exe",
+  "sha256": "748783bfae9a29cfd907f4ea1ba19ec5e68a79aeac9d897246769f0cf1f9f7ef",
+  "notes": "1.0.5 (BETA) - CTK-691 (IDES 2.0) support: bug fixes and more support - correct Parameter Set mapping for tone upload, panel slot numbering, full memory scan. Documents data shortcut, UI/translation fixes and a detailed support debug report."
 }
